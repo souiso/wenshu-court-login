@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+_captcha_current.png
+debug_*.html
+*.html
